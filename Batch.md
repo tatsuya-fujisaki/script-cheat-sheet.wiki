@@ -2,6 +2,7 @@
 * `start` command regards the first double-quoted string as a title.
   * https://technet.microsoft.com/en-us/library/cc770297.aspx
 * `start <file>` opens `<file>` with the default program.
+* Extensions of executables included `%PATHEXT%` are omissible.
 * Don't end a then-clause of `if` with a closing parenthesis (`)`) because when a process reaches the then-clause, the process falls through to an else-clause too.
 ```batch
 if %db% == production (
@@ -15,7 +16,6 @@ if %db% == production (
 * Add `@echo off` to any batch file.
 * Add `title %~df0` to a batch file if it requires any user interaction to close the console.
 * Add `cd /d %~dp0` to a batch file if it uses its parent directory.
-* Specify extensions of executables for clarity even if `%PATHEXT%` contains the extensions.
 * Be case-sensitive in folder names, file names and command-line switches for clarity.
 
 # How to start a command prompt as an administrator
