@@ -1,5 +1,45 @@
 # Run built-in executables
 
+whoami
+```batch
+rem Print <userdomain>/<usename>
+whoami
+
+rem Print my account's CN (Common Name) of LDAP in FQDN format
+whoami /fqdn
+```
+
+netstat
+```batch
+rem -a ... shows listening ports
+rem -b ... shows process names
+rem -f ... shows with FQDN
+rem -o ... shows process IDs
+
+netstat -abfo
+
+rem Find open ports. Note that open UDP ports are displayed with "*:*"
+netstat  -an | findstr "ESTABLISHED LISTENING *:*" | sort
+```
+
+wmic
+```batch
+wmic /output:products.txt product list brief
+wmic /output:services.txt service list brief
+wmic /output:processes.txt process list brief
+wmic /output:startups.txt startup list brief
+wmic /output:updates.txt qfe listbrief
+
+rem Set priority to the lowest
+wmic process where name="foo.exe" call setpriority idle
+```
+
+gpresult
+```batch
+rem Print RSoP (Resultant Set of Policy) summary data. In other words, it is a list of policies applied to this user.
+gpresult /r
+```
+
 Run a batch file in a UNC path
 ```batch
 rem Pushd %~dp0 rather than %cd% because %cd% defaults to C:\Windows when the script is on a UNC path.
@@ -21,35 +61,7 @@ copy /b /y file1.txt.origin file1.txt
 
 Find available Wi-Fi
 ```batch
-netsh.exe wlan show network
-```
-
-Find open ports
-```batch
-rem Open UDP ports are displayed with "*:*"
-NETSTAT.EXE -an | findstr "ESTABLISHED LISTENING *:*" | sort
-```
-
-netstat
-```batch
-rem -a ... shows listening ports
-rem -b ... shows process names
-rem -f ... shows with FQDN
-rem -o ... shows process IDs
-
-NETSTAT.EXE -abfo
-```
-
-wmic
-```batch
-WMIC.exe /OUTPUT:products.txt PRODUCT LIST BRIEF
-WMIC.exe /OUTPUT:services.txt SERVICE LIST BRIEF
-WMIC.exe /OUTPUT:processes.txt PROcESS LIST BRIEF
-WMIC.exe /OUTPUT:startups.txt STARTUP LIST BRIEF
-WMIC.exe /OUTPUT:updates.txt QFE LIST BRIEF
-
-rem Set priority to the lowest
-WMIC.exe process where name="foo.exe" call setpriority idle
+netsh wlan show network
 ```
 
 # Run Visual Studio CLI tools
@@ -57,7 +69,7 @@ WMIC.exe process where name="foo.exe" call setpriority idle
 nuget
 ```batch
 rem Place this batch file in a folder where a solution file exists or nuget throws an error.
-nuget.exe restore
+nuget restore
 
 call "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\Tools\LaunchDevCmd.bat"
 
@@ -67,17 +79,26 @@ set AssemblyVersion=2020.1.1.0
 set ClickOncePublishVersion=2020.1.1.0
 set ClickOnceProductName=Product1
 
-MSBuild.exe %Project%\%Project%.csproj "/p:Configuration=Release;AssemblyName=%AssemblyName%;AssemblyVersion=%AssemblyVersion%;ProductName=%ClickOnceProductName%;ApplicationVersion=%ClickOncePublishVersion%" /t:publish /v:m /m /nologo
+msbuild %Project%\%Project%.csproj "/p:Configuration=Release;AssemblyName=%AssemblyName%;AssemblyVersion=%AssemblyVersion%;ProductName=%ClickOnceProductName%;ApplicationVersion=%ClickOncePublishVersion%" /t:publish /v:m /m /nologo
 
-explorer.exe %Project%\bin\Release\app.publish
+explorer %Project%\bin\Release\app.publish
+```
+
+sn
+```batch
+call "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\Tools\LaunchDevCmd.bat"
+
+rem Print PublicKeyToken of a DLL
+sn -T Foo.dll
 ```
 
 dumpbin
 ```batch
-rem dumpbin.exe is part of C++ toolset that is an optional component of Visual Studio.
+rem TODO: Install the C++ toolset of Visual Studio, which contains dumpbin.exe
+
 call "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\Tools\LaunchDevCmd.bat"
 
-dumpbin.exe /headers %* | findstr /i .pdb
+dumpbin /headers %* | findstr /i .pdb
 ```
 
 gacutil
@@ -85,7 +106,7 @@ gacutil
 call "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\Tools\LaunchDevCmd.bat"
 
 rem Print all DLLs in the global assembly cache.
-gacutil.exe /l
+gacutil /l
 ```
 
 ildasm
@@ -93,7 +114,7 @@ ildasm
 call "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\Tools\LaunchDevCmd.bat"
 
 rem Output in HTML rather than GUI because the former is in color whereas the latter is in black and white.
-ildasm.exe /nobar /source /html /out=%~n1.html %1
+ildasm /nobar /source /html /out=%~n1.html %1
 
 start %~n1.html
 ```
@@ -103,15 +124,15 @@ start %~n1.html
 imagemagick
 ```batch
 rem Convert .png to .ico
-magick.exe foo.png foo.ico
+magick foo.png foo.ico
 
 rem Horizontally merge two images
-magick.exe convert +append left.jpg right.jpg result.jpg
+magick convert +append left.jpg right.jpg result.jpg
 
 rem Vertically merge two images
-magick.exe convert -append top.jpg bottom.jpg result.jpg
+magick convert -append top.jpg bottom.jpg result.jpg
 
 rem Merge three images
-magick.exe convert +append upper-left.jpg upper-right.jpg temp.jpg
-magick.exe convert -append temp.jpg lower-left.jpg result.jpg
+magick convert +append upper-left.jpg upper-right.jpg temp.jpg
+magick convert -append temp.jpg lower-left.jpg result.jpg
 ```
