@@ -1,1 +1,2 @@
 # Markdowns
+* [[Bash|Bash]]
