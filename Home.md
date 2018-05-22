@@ -1,5 +1,6 @@
 # Markdowns
 * [[Bash|Bash]]
+* [[Batch|Batch]]
 * [[PowerShell]]
 * [[JScript|JScript]]
-* [[Batch|Batch]]
+* [[Shortcuts|Shortcuts]]
