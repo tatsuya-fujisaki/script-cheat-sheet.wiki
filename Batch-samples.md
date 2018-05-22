@@ -52,7 +52,25 @@ rem Set priority to the lowest
 WMIC.exe process where name="foo.exe" call setpriority idle
 ```
 
-# Run .net executables
+# Run Visual Studio CLI tools
+
+nuget
+```batch
+rem Place this batch file in a folder where a solution file exists or nuget throws an error.
+nuget.exe restore
+
+call "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\Tools\LaunchDevCmd.bat"
+
+set Project=Project1
+set AssemblyName=Assembly1
+set AssemblyVersion=2020.1.1.0
+set ClickOncePublishVersion=2020.1.1.0
+set ClickOnceProductName=Product1
+
+MSBuild.exe %Project%\%Project%.csproj "/p:Configuration=Release;AssemblyName=%AssemblyName%;AssemblyVersion=%AssemblyVersion%;ProductName=%ClickOnceProductName%;ApplicationVersion=%ClickOncePublishVersion%" /t:publish /v:m /m /nologo
+
+explorer.exe %Project%\bin\Release\app.publish
+```
 
 dumpbin
 ```batch
@@ -68,6 +86,16 @@ call "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\Tool
 
 rem Print all DLLs in the global assembly cache.
 gacutil.exe /l
+```
+
+ildasm
+```batch
+call "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\Tools\LaunchDevCmd.bat"
+
+rem Output in HTML rather than GUI because the former is in color whereas the latter is in black and white.
+ildasm.exe /nobar /source /html /out=%~n1.html %1
+
+start %~n1.html
 ```
 
 # Run third-party executables
