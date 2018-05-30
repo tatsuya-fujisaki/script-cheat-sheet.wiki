@@ -5,7 +5,7 @@ pip install --upgrade pip
 ```
 
 # How to install a package
---user is to install a package deep under %USERPROFILE% so does not require administrative rights
+`--user` is to install a package deep under `%USERPROFILE%` so does not require administrative rights
 ```batch
 pip install --user --upgrade <package>
 ```
