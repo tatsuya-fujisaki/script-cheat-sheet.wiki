@@ -1,13 +1,13 @@
 # How to upgrade pip
 This operation requires administrative rights
 ```batch
-pip install --upgrade pip
+pip install -U pip
 ```
 
 # How to install a package
 `--user` is to install a package deep under `%USERPROFILE%` so does not require administrative rights
 ```batch
-pip install --user --upgrade <package>
+pip install --user -U <package>
 ```
 
 # How to uninstall a package
