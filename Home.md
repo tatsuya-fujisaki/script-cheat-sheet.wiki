@@ -4,4 +4,5 @@
 * [[PowerShell]]
 * [[JScript|JScript]]
 * [[Shortcuts|Shortcuts]]
+* [[npm|npm]]
 * [[pip|pip]]
