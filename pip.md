@@ -1,7 +1,6 @@
 # How to upgrade pip
-This operation requires administrative rights
 ```batch
-pip install -U pip
+sudo pip install -U pip
 ```
 
 # How to install a package
