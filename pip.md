@@ -1,16 +1,16 @@
 # How to upgrade pip
-```batch
+```bash
 sudo pip install -U pip
 ```
 
 # How to install a package
 `--user` is to install a package deep under `%USERPROFILE%` so does not require administrative rights
-```batch
+```bash
 pip install --user -U <package>
 ```
 
 # How to uninstall a package
-```batch
+```bash
 pip uninstall -y <package>
 ```
 
@@ -20,6 +20,6 @@ pip list
 ```
 
 # How to list the installed location of a package
-```batch
+```bash
 pip show <package>
 ```
