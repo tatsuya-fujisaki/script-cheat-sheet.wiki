@@ -1,12 +1,12 @@
 # How to upgrade pip
 ```bash
-sudo pip install -U pip
+sudo pip install --upgrade pip
 ```
 
 # How to install a package
 `--user` is to install a package deep under `%USERPROFILE%` so does not require administrative rights
 ```bash
-pip install --user -U <package>
+pip install --user --upgrade <package>
 ```
 
 # How to uninstall a package
