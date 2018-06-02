@@ -11,6 +11,12 @@ Update npm itself
 sudo npm install npm -g
 ```
 
+Install a scoped package
+```bash
+npm install @scope/project
+```
+https://docs.npmjs.com/getting-started/scoped-packages
+
 Locally and globally
 
 Operation|Locally|Globally
