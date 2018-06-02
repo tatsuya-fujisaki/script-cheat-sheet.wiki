@@ -15,5 +15,5 @@ Install local packages in all types of dependencies in `package.json`|npm instal
 Install local packages in all types of dependencies except `devDependencies` in `package.json`|npm install --production|(n/a)
 Install a local package adding it to `dependencies` in `package.json`|npm install <package>|(n/a)
 Install a local package adding it to `devDependencies` in `package.json`|npm install <package> -D|(n/a)
-Uninstall a local package removing it from `dependencies` in `package.json`|npm uninstall \<package> -P|(n/a)
+Uninstall a local package removing it from `dependencies` in `package.json`|npm uninstall \<package>|(n/a)
 Uninstall a local package removing it from `devDependencies` in `package.json`|npm uninstall \<package> -D|(n/a)
