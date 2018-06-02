@@ -8,8 +8,8 @@ Locally and globally
 Operation|Locally|Globally
 ---|---|---
 Print packages|npm ls|npm ls -g
-Install a package|npm install \<package> --no-save|npm install \<package> -g
-Uninstall a package|npm uninstall \<package>|npm uninstall \<package> -g
+Install a package|npm install \<package> --no-save|sudo npm install \<package> -g
+Uninstall a package|npm uninstall \<package>|sudo npm uninstall \<package> -g
 Run a local package|npx \<package>|(n/a)
 Install local packages in all types of dependencies in `package.json`|npm install|(n/a)
 Install local packages in all types of dependencies except `devDependencies` in `package.json`|npm install --production|(n/a)
