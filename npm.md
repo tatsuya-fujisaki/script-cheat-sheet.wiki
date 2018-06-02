@@ -8,6 +8,7 @@ Locally and globally
 Operation|Locally|Globally
 ---|---|---
 Print packages|npm ls|npm ls -g
+Create `package.json`|npm init -y|(n/a)
 Install a package|npm install \<package> --no-save|sudo npm install \<package> -g
 Uninstall a package|npm uninstall \<package>|sudo npm uninstall \<package> -g
 Run a local package|npx \<package>|(n/a)
