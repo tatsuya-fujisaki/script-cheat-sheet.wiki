@@ -17,6 +17,11 @@ npm install @scope/project
 ```
 https://docs.npmjs.com/getting-started/scoped-packages
 
+Run a local package
+```bash
+npx <package>
+```
+
 Locally and globally
 
 Operation|Locally|Globally
