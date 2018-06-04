@@ -8,9 +8,14 @@ npm config set registry http://registry.example.com:8080
 npm config list
 ```
 
-Update npm itself
+How to update npm itself
 ```bash
 npm install npm -g
+```
+
+How to update global packages
+```bash
+npm update -g
 ```
 
 Install a scoped package
