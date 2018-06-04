@@ -8,7 +8,7 @@ npm config set registry http://registry.example.com:8080
 
 Update npm itself
 ```bash
-sudo npm install npm -g
+npm install npm -g
 ```
 
 Install a scoped package
