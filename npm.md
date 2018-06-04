@@ -11,7 +11,7 @@ npm config list
 How to list packages
 ```bash
 npm ls --depth 0 2> /dev/null
-npm ls --depth 0 -g /dev/null
+npm ls --depth 0 -g 2> /dev/null
 
 # Windows command-line
 # npm ls --depth 0 2> nul
