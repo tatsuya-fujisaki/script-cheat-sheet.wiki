@@ -1,4 +1,5 @@
 # Note
+* `%RANDOM%` outputs a random number between 0 and 32767.
 * `start` command regards the first double-quoted string as a title.
   * https://technet.microsoft.com/en-us/library/cc770297.aspx
 * `start <file>` opens `<file>` with the default program.
