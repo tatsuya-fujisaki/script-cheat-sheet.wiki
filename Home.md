@@ -1,8 +1,9 @@
 # Markdowns
+* [[Shortcuts|Shortcuts]]
 * [[Bash|Bash]]
 * [[Batch|Batch]]
 * [[PowerShell]]
+* [[VBScript|VBScript]]
 * [[JScript|JScript]]
-* [[Shortcuts|Shortcuts]]
 * [[npm|npm]]
 * [[pip|pip]]
