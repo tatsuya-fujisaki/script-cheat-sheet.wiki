@@ -1,6 +1,6 @@
 # How to run .js
 ```batch
-cscript Foo.js //nologo
+cscript Main.js //nologo
 ```
 
 # References
