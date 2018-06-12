@@ -1,3 +1,12 @@
+# Template
+```batch
+@echo off
+
+title %~df0
+
+cd /d %~dp0
+```
+
 # Note
 * `%RANDOM%` outputs a random number between 0 and 32767.
 * `start` command regards the first double-quoted string as a title.
