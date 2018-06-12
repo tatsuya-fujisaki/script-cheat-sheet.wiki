@@ -1,6 +1,6 @@
 # How to run .vbs
 ```batch
-cscript Foo.vbs //nologo
+cscript Main.vbs //nologo
 ```
 
 # Template
