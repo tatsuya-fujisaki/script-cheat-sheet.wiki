@@ -1,3 +1,8 @@
+# How to run .vbs
+```batch
+CScript Foo.vbs /nologo
+```
+
 # Template
 ```vbs
 Option Explicit
