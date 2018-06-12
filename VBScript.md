@@ -1,0 +1,4 @@
+# Template
+```vbs
+Option Explicit
+```
