@@ -2,6 +2,7 @@
 * [[Shortcuts|Shortcuts]]
 * [[Bash|Bash]]
 * [[Batch|Batch]]
+* [[Batch samples|Batch samples]]
 * [[PowerShell]]
 * [[VBScript|VBScript]]
 * [[JScript|JScript]]
