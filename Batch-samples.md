@@ -9,6 +9,12 @@ rem Print my account's CN (Common Name) of LDAP in FQDN format
 whoami /fqdn
 ```
 
+net user
+```batch
+rem Print the detail of a user
+net user <username> /domain
+```
+
 netstat
 ```batch
 rem -a ... shows listening ports
