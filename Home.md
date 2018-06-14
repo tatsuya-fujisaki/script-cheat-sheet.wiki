@@ -4,6 +4,7 @@
 * [[Batch|Batch]]
 * [[Batch samples|Batch samples]]
 * [[Batch samples of path|Batch samples of path]]
+* [[Batch samples of time|Batch samples of time]]
 * [[PowerShell]]
 * [[VBScript|VBScript]]
 * [[JScript|JScript]]
