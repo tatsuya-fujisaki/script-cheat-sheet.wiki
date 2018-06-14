@@ -3,6 +3,7 @@
 * [[Bash|Bash]]
 * [[Batch|Batch]]
 * [[Batch samples|Batch samples]]
+* [[Batch samples of path|Batch samples of path]]
 * [[PowerShell]]
 * [[VBScript|VBScript]]
 * [[JScript|JScript]]
