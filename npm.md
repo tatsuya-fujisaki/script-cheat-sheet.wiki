@@ -1,9 +1,9 @@
-List configurations
+How to list configurations
 ```bash
 npm config list
 ```
 
-How to list node_modules folders
+How to print`node_modules` folder
 ```bash
 npm root
 npm root -g
