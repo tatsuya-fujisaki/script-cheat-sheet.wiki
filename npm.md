@@ -1,21 +1,23 @@
-Configure npm over proxy
+List configurations
 ```bash
-npm config set strict-ssl false
-npm config set proxy http://proxy.example.com:8080
-npm config set https-proxy http://proxy.example.com:8080
-npm config set registry http://registry.example.com:8080
-
 npm config list
+```
+
+How to list node_modules folders
+```bash
+npm root
+npm root -g
 ```
 
 How to list packages
 ```bash
+# Bash
 npm ls --depth 0 2> /dev/null
 npm ls --depth 0 -g 2> /dev/null
 
-# Windows command-line
-# npm ls --depth 0 2> nul
-# npm ls --depth 0 -g 2> nul
+# Windows Command Prompt
+npm ls --depth 0 2> nul
+npm ls --depth 0 -g 2> nul
 ```
 
 How to update npm itself
