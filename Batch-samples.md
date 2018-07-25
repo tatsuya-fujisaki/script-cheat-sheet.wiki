@@ -104,7 +104,7 @@ rem Install "VC++ ... tools" from a Visual Studio installer as it contains dumpb
 
 call "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\Tools\LaunchDevCmd.bat"
 
-dumpbin /headers %* | findstr /i .pdb
+dumpbin /headers *.exe | findstr /i .pdb
 ```
 
 gacutil
