@@ -100,7 +100,7 @@ sn -T Foo.dll
 
 dumpbin
 ```batch
-rem TODO: Install the C++ toolset of Visual Studio, which contains dumpbin.exe
+rem Install "VC++ ... tools" from a Visual Studio installer as it contains dumpbin.exe
 
 call "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\Tools\LaunchDevCmd.bat"
 
