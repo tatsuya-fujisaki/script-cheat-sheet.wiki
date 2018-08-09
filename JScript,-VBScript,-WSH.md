@@ -20,7 +20,7 @@ function doubleQuote(s) {
 var shell = WScript.CreateObject('WScript.Shell');
 var fso = WScript.CreateObject('Scripting.FileSystemObject');
 
-// Set the current directory to the script directory
+// Set the script directory to the current directory
 shell.CurrentDirectory = fso.GetParentFolderName(WScript.ScriptFullName);
 ```
 
