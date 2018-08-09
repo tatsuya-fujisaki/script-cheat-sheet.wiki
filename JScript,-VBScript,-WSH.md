@@ -5,6 +5,25 @@
 cscript Main.js //nologo
 ```
 
+## Template
+```js
+'use strict';
+
+function singleQuote(s) {
+  return "'" + s + "'";
+}
+
+function doubleQuote(s) {
+  return '"' + s + '"';
+}
+
+var shell = WScript.CreateObject('WScript.Shell');
+var fso = WScript.CreateObject('Scripting.FileSystemObject');
+
+// Set the current directory to the script directory
+shell.CurrentDirectory = fso.GetParentFolderName(WScript.ScriptFullName);
+```
+
 ## References
 * [JScript Version Information (and info about what versions support what elements)](https://msdn.microsoft.com/en-us/library/2z6exc9e.aspx)
 * [JScript (ECMAScript3)](https://msdn.microsoft.com/en-us/library/hbxc2t98.aspx)
@@ -41,7 +60,6 @@ End Function
 ```
 
 # WScript
-
 Property|Description
 ---|---
 WScript.ScriptFullName|Absolute path to script
