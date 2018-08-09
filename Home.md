@@ -6,6 +6,6 @@
 * [[Batch samples of path|Batch samples of path]]
 * [[Batch samples of time|Batch samples of time]]
 * [[PowerShell]]
-* [[JScript, VBScript and WSH|JScript, VBScript and WSH]]
+* [[JScript, VBScript, WSH|JScript, VBScript, WSH]]
 * [[npm|npm]]
 * [[pip|pip]]
