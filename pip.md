@@ -1,6 +1,7 @@
 # How to upgrade pip
+Run command prompt as administrator in Windows instead of prepending `sudo`
 ```bash
-sudo pip install --upgrade pip
+sudo python -m pip install --upgrade pip
 ```
 
 # How to install a package
