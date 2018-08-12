@@ -1,12 +1,12 @@
 # How to upgrade pip
-Run command prompt as administrator in Windows instead of prepending `sudo`
 ```bash
+# Run command prompt as administrator in Windows instead of prepending `sudo`
 sudo python -m pip install --upgrade pip
 ```
 
 # How to install a package
-`--user` is to install a package deep under `%USERPROFILE%` so does not require administrative rights
 ```bash
+# --user is to install a package deep under %USERPROFILE% so does not require administrative rights
 pip install --user --upgrade <package>
 ```
 
