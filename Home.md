@@ -1,11 +1,1 @@
-# Markdowns
-* [[Shortcuts|Shortcuts]]
-* [[Bash|Bash]]
-* [[Batch|Batch]]
-* [[Batch samples|Batch samples]]
-* [[Batch samples of path|Batch samples of path]]
-* [[Batch samples of time|Batch samples of time]]
-* [[PowerShell]]
-* [[JScript, VBScript, WSH|JScript, VBScript, WSH]]
-* [[npm|npm]]
-* [[pip|pip]]
+ 
